@@ -2,7 +2,7 @@
 A database-first Java Swing desktop application designed for convenient meeting room, conference hall, and equipment booking.
 This project was built to demonstrate robust RDBMS features, transaction integrity, normalization, and relational query design.
 ---
-## 📺 Demo
+## Demo
 [Watch the Project Demo Video](https://drive.google.com/file/d/1z0lvKEV80YmjESTtp-gDf9dGviXsgGvC/view?usp=sharing)
 ---
 ## Key Features
