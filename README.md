@@ -16,15 +16,6 @@ This project was built to demonstrate robust RDBMS features, transaction integri
 * **Database**: MySQL 8.x
 * **Driver**: MySQL Connector/J
 ---
-### Entity-Relationship (ER) Diagram
-```mermaid
-
-2. Run the SQL statements inside [schema.sql](schema.sql). This will build the database (`spacebooking`), create all tables, stored procedures, views, triggers, and seed initial test data.
-3. Open `SpaceResourceBooking/DBManager.java` and edit your database credentials:
-   ```java
-   private static final String USERNAME = "root";
-   private static final String PASSWORD = "your_mysql_password";
-   ```
 ### 3. Running the Project
 #### Option A: Running in Eclipse IDE
 1. Open Eclipse.
@@ -36,18 +27,7 @@ This project was built to demonstrate robust RDBMS features, transaction integri
 2. Ensure you have the **Extension Pack for Java** installed.
 3. Add the MySQL Connector JAR to the **Referenced Libraries** in the Java Projects panel.
 4. Navigate to [AuthGUI.java](SpaceResourceBooking/AuthGUI.java) and click **Run**.
-#### Option C: Running via Command Line
-1. Place your `mysql-connector-j-8.x.x.jar` in the root folder.
-2. Compile the source:
-   ```bash
-   mkdir bin
-   javac -d bin -cp "mysql-connector-j-8.x.x.jar" SpaceResourceBooking/*.java
-   ```
-3. Run the compiled application:
-   ```bash
-   java -cp "bin;mysql-connector-j-8.x.x.jar" SpaceResourceBooking.AuthGUI
-   ```
----
+
 ## Demo Login Credentials
 Seed accounts created during setup:
 * **Admin User**: `admin@booking.com` (Password: `admin123`)
